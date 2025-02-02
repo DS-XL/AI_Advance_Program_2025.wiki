@@ -31,8 +31,6 @@ Report: Product manager (with the help from others)
 2nd scrum meeting: Making sure the report is done before the class. 
 
 
-# Do these before class
-
 ## Get to know the business
 
 - [Class video - Watch it before the class](https://youtu.be/6H3mnJMQyrE)
