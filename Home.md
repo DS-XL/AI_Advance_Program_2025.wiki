@@ -1,0 +1,19 @@
+Welcome to the AI_Advance_Program_2025 wiki!
+
+
+|          | Date                        | Content                                                                                                                                       | Type                       | Speaker                  |
+| -------- | --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- | ------------------------ |
+| Module 1 | 2/2                         | Self introduction. Intro to agile. Sign up for groups and define roles and responsibilities. Introduction to Product management and Meetfresh | Intro                      | Tara                     |
+| Module 1 | 2/9                         | Project ideation and brainstorming; need finding and design alternatives                                                                      | Discussion and Lecture     | Tara                     |
+| Module 1 | 2/16                        | Intro to brainstorming, low fidelity prototyping, and UX design evaluation                                                                    | Discussion and Lecture     | Tara                     |
+| Module 2 | Wednesday, Thursday, Friday | Optional Q&A                                                                                                                                  | Discussion                 | Emma, Hunter, Sean       |
+| Module 2 | 2/23                        | Project ideation and brainstorming; need finding and design alternatives                                                                      | Report (Stakeholder)       | Tara, Emma, Hunter       |
+| Module 2 | Wednesday, Thursday, Friday | Optional Q&A                                                                                                                                  | Discussion                 | Emma, Hunter, Sean       |
+| Module 2 | 3/2                         | Brainstorming, low fidelity prototyping, and evaluation                                                                                       | Report (Stakeholder)       | Tara, Emma, Hunter       |
+|          | Monday, Tuesday             | Data Gathering and Exlploration                                                                                                               | Vidoe Study                |                          |
+| Module 3 | 3/9                         | Data Gathering and Model Building                                                                                                             | Discussion                 | Emma, Hunter, Sean       |
+| Module 3 | 3/16                        | Data Gathering and Model Building                                                                                                             | Report                     | Emma, Hunter, Sean       |
+|          | Monday, Tuesday             | Model Evaluation                                                                                                                              | Vidoe Study                |                          |
+| Module 4 | 3/23                        | Model Evaluation and Iteration                                                                                                                | Discussion                 | Emma, Hunter, Sean       |
+| Module 4 | 3/30                        | Model Evaluation and Iteration                                                                                                                | Report (Stakeholder)       | Emma, Hunter, Sean       |
+| Module 5 | 4/6                         | Final Presentation                                                                                                                            | Presentation (Stakeholder) | Tara, Emma, Hunter, Sean |
