@@ -1,7 +1,8 @@
 # Resources mentioned during the class:
 
 [PRFAQ](https://productstrategy.co/working-backwards-the-amazon-prfaq-for-product-innovation/)
-[Book - Working Backwards] (https://www.amazon.com/Working-Backwards-Insights-Stories-Secrets/dp/1250267595)
+
+[Book - Working Backwards](https://www.amazon.com/Working-Backwards-Insights-Stories-Secrets/dp/1250267595)
 
 # Do these before class
 Watch the below video: [Introduction to need-finding video](https://youtu.be/QS3vX__2dYw)
