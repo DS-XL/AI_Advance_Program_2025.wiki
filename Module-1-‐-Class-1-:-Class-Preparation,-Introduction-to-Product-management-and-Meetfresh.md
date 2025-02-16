@@ -10,26 +10,7 @@ Head TA will collect your resumes during the class and share with the instructor
 ![image](https://user-images.githubusercontent.com/66924446/92333555-05943080-f04c-11ea-92d1-9b925678ce49.png)
 
 [Agile doc](https://drive.google.com/file/d/1yr81B03JjYgQDrMtPVa_rSUHgQgKQciO/view?usp=share_link)
-
-# Self Introduction (30 mins)
-
-Please introduce yourselves to each other. Highlight your background and the potential roles you are interested in. 
-
-# Break into groups, assign roles and responsibilities(30 mins)
-[Student Information Sheet](https://docs.google.com/spreadsheets/d/1wPM8R8xvPm6TJo8hi6RNTSCyE3p01nFdOiNtbf3awyE/edit?usp=sharing)
-Please establish communication channel. 
-
-# To do before next class
-Conduct 2 scrum team ritual before the next class  
-
-Scrum meeting organizer: Scrum master 
-
-Report: Product manager (with the help from others)
-
-1st scrum meeting: Distribute the work needed to complete the report required before class 01.
-
-2nd scrum meeting: Making sure the report is done before the class. 
-
+ 
 
 ## Get to know the business
 
@@ -62,33 +43,7 @@ Report: Product manager (with the help from others)
 
 ### Explore more to get to know the business better
 
-## Homework before the class
-
-Please write a report with the below contents:
-
-- Summarising your understanding of the business - 2 pages
-- Answering the below questions - 2 pages
-
-We will review your reports together as a class.
-
-## Recommendation system
-
-- Potential user: After understanding the business, who do you think can benefit from a recommendation system?
-- What can be recommended: After understanding the business, what do you think can be recommended to a potential user?
-- How do you plan to find out? How to validate your idea? We will introduce the need-finding process in the following classes.
-
-Please upload your report to **Class 01** folder. Name your report with your group number.
-
-# Class contents
-
-## Agenda
-
-- Introduction to product management - 20 mins lecture, 10 mins discussion
-- Review of the business understanding - 1.5 hours, review 6 groups
-
-## Resources
-
-### Product management 
+## Product management 
 
 #### What is product management？
 Product management is the process of guiding a product from its conception through its development, launch, and ongoing improvement, with the goal of maximizing its value to customers and the business. It involves a range of activities and responsibilities that are carried out by product managers and cross-functional teams, including product strategy, planning, prioritization, development, marketing, and lifecycle management.
@@ -269,5 +224,3 @@ The drivers of the delivery of the below milestones:
 
 [2:05:48](https://www.youtube.com/watch?v=lF70OuNWdrM&t=7548s) wrap up
 
-# Homework
-See class 02 "Do these before class"
