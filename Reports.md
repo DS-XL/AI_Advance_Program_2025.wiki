@@ -19,21 +19,6 @@ Write a report to explain 3 of the below need-finding methods mentioned in the v
 1. Conduct the need-finding. Please make sure to include 3 types of need-finding activities. You need to conduct user interviews. The rest 2 types of need-finding can be chosen freely. 
 
 
-## Homework:
-1. Please read slides related to the below:
-
-    ![image](https://user-images.githubusercontent.com/66924446/158042556-52fef684-8eb2-4fa0-b3ec-574bab701696.png)
-
-    ![image](https://user-images.githubusercontent.com/66924446/93023663-2281b400-f5b6-11ea-92fc-1b0a4fca4dca.png)
-
-    ![image](https://user-images.githubusercontent.com/66924446/93023830-675a1a80-f5b7-11ea-8b30-85f23dd374c0.png)
-
-1. Plan the individual brainstorming
-    ![image](https://user-images.githubusercontent.com/66924446/159152507-6e7b7528-7f2b-4cae-8b3e-aa5ace84c611.png)
-
-1. Perform the individual brainstorming
-    ![image](https://user-images.githubusercontent.com/66924446/159152476-d5a6037e-00b7-4293-92ab-791a68879f00.png)
-
 1. Perform group brainstorming and decide on an idea to pursue low fidelity prototyping.
 1. Create 3 low fidelity prototypes using one or more prototyping methods. 
 1. Perform user interviews to gather feedback on the prototypes and modify them accordingly.
