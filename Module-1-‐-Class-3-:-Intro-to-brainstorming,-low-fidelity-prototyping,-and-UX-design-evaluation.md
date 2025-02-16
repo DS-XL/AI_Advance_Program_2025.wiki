@@ -40,3 +40,18 @@ Qualitative evaluation is similar to methods of need-findings, such as:
 * Think aloud
 * Post-event protocol 
 ```
+
+
+## Info:
+1. Please read the below parts of the slides:
+    ![image](https://user-images.githubusercontent.com/66924446/158042556-52fef684-8eb2-4fa0-b3ec-574bab701696.png)
+
+    ![image](https://user-images.githubusercontent.com/66924446/93023663-2281b400-f5b6-11ea-92fc-1b0a4fca4dca.png)
+
+    ![image](https://user-images.githubusercontent.com/66924446/93023830-675a1a80-f5b7-11ea-8b30-85f23dd374c0.png)
+
+1. Plan the individual brainstorming
+    ![image](https://user-images.githubusercontent.com/66924446/159152507-6e7b7528-7f2b-4cae-8b3e-aa5ace84c611.png)
+
+1. Perform the individual brainstorming
+    ![image](https://user-images.githubusercontent.com/66924446/159152476-d5a6037e-00b7-4293-92ab-791a68879f00.png)
