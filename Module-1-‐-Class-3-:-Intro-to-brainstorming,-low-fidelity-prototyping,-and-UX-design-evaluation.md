@@ -16,7 +16,24 @@ Group brainstorming, while very productive and necessary in many cases, has many
 * Power dynamics: a tendency to defer to more senior individuals and/or overpower the less senior ones. 
 ```
 
-Because of these challenges, in our projects, please start with individual brainstorming then move on to group brainstorming and discussion. 
+Because of these challenges, in our projects, please start with individual brainstorming then move on to group brainstorming and discussion.
+
+
+## Info:
+1. Please read the below parts of the slides:
+    ![image](https://user-images.githubusercontent.com/66924446/158042556-52fef684-8eb2-4fa0-b3ec-574bab701696.png)
+
+    ![image](https://user-images.githubusercontent.com/66924446/93023663-2281b400-f5b6-11ea-92fc-1b0a4fca4dca.png)
+
+    ![image](https://user-images.githubusercontent.com/66924446/93023830-675a1a80-f5b7-11ea-8b30-85f23dd374c0.png)
+
+1. Plan the individual brainstorming
+    ![image](https://user-images.githubusercontent.com/66924446/159152507-6e7b7528-7f2b-4cae-8b3e-aa5ace84c611.png)
+
+1. Perform the individual brainstorming
+    ![image](https://user-images.githubusercontent.com/66924446/159152476-d5a6037e-00b7-4293-92ab-791a68879f00.png)
+
+ 
 
 ## Low fidelity prototypes
 Low fidelity prototypes are very important for efficiently finding the right direction of the solution. In technical talent driven projects, it often happens that prototyping efforts directly jump to coding practice, which is very costly before figuring out the user value and design. In addition, the investment in coding the prototype will skew the team's judgment on the right solution. The team often falls into the trap of "sunk cost". Thus, it is strongly encouraged for projects, especially the user-facing ones, to start with low fidelity prototypes and high fidelity prototypes then progress to coding. 
@@ -40,18 +57,3 @@ Qualitative evaluation is similar to methods of need-findings, such as:
 * Think aloud
 * Post-event protocol 
 ```
-
-
-## Info:
-1. Please read the below parts of the slides:
-    ![image](https://user-images.githubusercontent.com/66924446/158042556-52fef684-8eb2-4fa0-b3ec-574bab701696.png)
-
-    ![image](https://user-images.githubusercontent.com/66924446/93023663-2281b400-f5b6-11ea-92fc-1b0a4fca4dca.png)
-
-    ![image](https://user-images.githubusercontent.com/66924446/93023830-675a1a80-f5b7-11ea-8b30-85f23dd374c0.png)
-
-1. Plan the individual brainstorming
-    ![image](https://user-images.githubusercontent.com/66924446/159152507-6e7b7528-7f2b-4cae-8b3e-aa5ace84c611.png)
-
-1. Perform the individual brainstorming
-    ![image](https://user-images.githubusercontent.com/66924446/159152476-d5a6037e-00b7-4293-92ab-791a68879f00.png)
