@@ -1,4 +1,4 @@
-## Homework before the class
+## Report 1 - Module 2-1
 
 Please write a report with the below contents:
 
@@ -20,7 +20,11 @@ Think aloud
 Post-event protocol 
 ```
 
+## Report 2 - Module 2-2
+
 1. Perform group brainstorming and decide on an idea to pursue low fidelity prototyping.
 1. Create 3 low fidelity prototypes using one or more prototyping methods. 
 1. Perform user interviews to gather feedback on the prototypes and modify them accordingly.
-1. Congratulations! Now you have a good idea and a potential solution to pursue! We will start on the technical journey in the next class!  
+1. Congratulations! Now you have a good idea and a potential solution to pursue! We will start on the technical journey in the next class! 
+
+## Report 3 - Please write a Press Release (Practice)
