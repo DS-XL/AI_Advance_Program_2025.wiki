@@ -8,6 +8,16 @@
 ### Foundational materials:
 Study Human-Computer Interaction Class - slides provided by TA. 
 
+![image](https://user-images.githubusercontent.com/66924446/158042484-2c12e13a-6688-4dd8-a99e-2b85acfdb2ab.png)
+
+1. Naturalistic observation
+1. Participant observation
+1. Hacks and workarounds
+1. Apprenticeship and ethnography
+1. Interviews and focus group 
+1. Think aloud
+1. Post-event protocol 
+
 
 # need-finding activity: 
         
